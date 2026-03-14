@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sign Up - AETHERNA</title>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="sign-up.css">
+</head>
+<body>
+
+    <a href="index.html" class="back-home">← Back to Home</a>
+
+    <div class="signup-container">
+        <div class="signup-visual">
+            <!-- Logo Aetherna -->
+            <img src="Group 39.png" alt="Aetherna Logo" class="signup-logo">
+
+            <h1>Join<br>AETHERNA</h1>
+            <p>Start your journey to a better version of yourself today.</p>
+            <div class="circle-decoration"></div>
+        </div>
+
+        <div class="signup-form-box">
+            <h2>Create Account</h2>
+            <form id="formSignup">
+                <div class="input-group">
+                    <label>Full Name</label>
+                    <input type="text" placeholder="Enter your name" required>
+                </div>
+                <div class="input-group">
+                    <label>Email Address</label>
+                    <input type="email" placeholder="name@example.com" required>
+                </div>
+                <div class="input-group">
+                    <label>Password</label>
+                    <input type="password" placeholder="Min. 8 characters" required>
+                </div>
+                <div class="terms">
+                    <input type="checkbox" id="agree" required>
+                    <label for="agree">I agree to the Terms & Conditions</label>
+                </div>
+                <button type="submit" class="btn-signup">REGISTER NOW</button>
+            </form>
+            <p class="login-link">Already have an account? <a href="login.html">Login here</a></p>
+        </div>
+    </div>
+
+    <script>
+        document.getElementById('formSignup').addEventListener('submit', function(e) {
+            e.preventDefault();
+            alert('Welcome to Aetherna! Your account is being created.');
+            window.location.href = "index.html"; 
+        });
+    </script>
+</body>
+</html>
