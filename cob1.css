@@ -382,9 +382,7 @@ a {
   box-shadow: 0 16px 40px rgba(0,0,0,0.12);
 }
 
-.feature-card--center {
-  border: 2px solid var(--clr-mint-dark);
-}
+
 
 .feature-card__title {
   font-family: var(--ff-body);
@@ -460,6 +458,7 @@ a {
   background: linear-gradient(180deg, var(--clr-mint-light) 0%, var(--clr-off-white) 100%);
   padding: 70px 80px;
   text-align: center;
+  overflow: hidden;
 }
 
 .team__heading {
@@ -471,11 +470,21 @@ a {
   letter-spacing: 0.04em;
 }
 
+.team__slider {
+  overflow: hidden;
+  width: 100%;
+  position: relative;
+}
+
 .team__cards {
   display: flex;
   gap: 32px;
-  justify-content: center;
-  flex-wrap: wrap;
+  width: max-content;
+  animation: teamScroll 20s linear infinite;
+}
+
+.team__slider:hover .team__cards {
+  animation-play-state: paused;
 }
 
 .team__card {
@@ -485,8 +494,8 @@ a {
   display: flex;
   align-items: stretch;
   box-shadow: var(--shadow-card);
-  max-width: 420px;
-  width: 100%;
+  width: 420px;
+  min-width: 420px;
   border: 1px solid var(--clr-mint-light);
   transition: transform 0.3s ease;
 }
@@ -535,6 +544,15 @@ a {
   width: 100%;
   height: 100%;
   object-fit: cover;
+}
+
+@keyframes teamScroll {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(calc(-420px * 3 - 32px * 3));
+  }
 }
 
 /* ===== FOOTER ===== */
