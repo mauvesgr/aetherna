@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login - AETHERNA</title>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="login.css">
+</head>
+<body>
+
+    <!-- Tombol Kembali ke Home -->
+    <a href="index.html" class="back-home">← Back to Home</a>
+
+    <div class="login-container">
+        <!-- Sisi Kiri: Visual -->
+        <div class="login-visual">
+            <h1>Welcome<br>Back!</h1>
+            <p>Continue your journey to a healthier lifestyle. Log in to track your progress.</p>
+            <div class="circle-decoration"></div>
+        </div>
+
+        <!-- Sisi Kanan: Form Login -->
+        <div class="login-form-box">
+            <h2>Login</h2>
+            <form id="formLogin">
+                <div class="input-group">
+                    <label>Email Address</label>
+                    <input type="email" placeholder="name@example.com" required>
+                </div>
+                <div class="input-group">
+                    <label>Password</label>
+                    <input type="password" placeholder="••••••••" required>
+                </div>
+                
+                <div class="terms">
+                    <input type="checkbox" id="remember">
+                    <label for="remember">Remember me</label>
+                </div>
+
+                <button type="submit" class="btn-login">LOGIN</button>
+            </form>
+            
+            <!-- Link Signup -->
+            <p class="login-link">Don't have an account? <a href="sign-up.html">Register here</a></p>
+        </div>
+    </div>
+
+    <script>
+        document.getElementById('formLogin').addEventListener('submit', function(e) {
+            e.preventDefault();
+            alert('Welcome back! Redirecting...');
+            window.location.href = "index.html"; // bisa diganti ke dashboard.html nanti
+        });
+    </script>
+
+</body>
+</html>

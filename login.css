@@ -1,0 +1,185 @@
+/* Reset & Font */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Montserrat', sans-serif;
+    background-color: #F5FEFB;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+/* Tombol Back ke Home */
+.back-home {
+    position: absolute;
+    top: 30px;
+    left: 30px;
+    text-decoration: none;
+    color: #4A90A4;
+    font-weight: 700;
+    font-size: 0.9rem;
+    transition: 0.3s;
+}
+
+.back-home:hover {
+    transform: translateX(-5px);
+}
+
+/* Container Utama */
+.login-container {
+    width: 900px;
+    height: 600px;
+    background: white;
+    display: flex;
+    border-radius: 40px;
+    overflow: hidden;
+    box-shadow: 0 25px 60px rgba(74, 144, 164, 0.15);
+}
+
+/* Visual / Kiri */
+.login-visual {
+    flex: 1;
+    background: linear-gradient(135deg, #B2D8D8, #D1F2EB);
+    padding: 60px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    color: #2c3e50;
+    position: relative;
+}
+
+.login-visual h1 {
+    font-size: 3.5rem;
+    font-weight: 800;
+    line-height: 1.1;
+    margin-bottom: 20px;
+    text-transform: uppercase;
+}
+
+.login-visual p {
+    font-size: 1.1rem;
+    line-height: 1.6;
+    opacity: 0.8;
+}
+
+.circle-decoration {
+    position: absolute;
+    bottom: -60px;
+    left: -60px;
+    width: 250px;
+    height: 250px;
+    background: rgba(255,255,255,0.2);
+    border-radius: 50%;
+}
+
+/* Form / Kanan */
+.login-form-box {
+    flex: 1.2;
+    padding: 60px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.login-form-box h2 {
+    font-size: 2.2rem;
+    font-weight: 700;
+    margin-bottom: 30px;
+    color: #333;
+}
+
+/* Input */
+.input-group {
+    margin-bottom: 25px;
+}
+
+.input-group label {
+    display: block;
+    font-weight: 700;
+    font-size: 0.85rem;
+    margin-bottom: 10px;
+    color: #777;
+}
+
+.input-group input {
+    width: 100%;
+    padding: 15px;
+    border-radius: 12px;
+    border: 1px solid #eee;
+    background: #fdfdfd;
+    font-size: 1rem;
+    outline: none;
+    transition: 0.3s;
+}
+
+.input-group input:focus {
+    border-color: #4A90A4;
+    background: white;
+    box-shadow: 0 0 10px rgba(74,144,164,0.1);
+}
+
+/* Checkbox */
+.terms {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    font-size: 0.85rem;
+    margin-bottom: 35px;
+    color: #555;
+}
+
+/* Tombol Login */
+.btn-login {
+    width: 100%;
+    padding: 18px;
+    background-color: #F8A3A3;
+    border: none;
+    border-radius: 15px;
+    color: #333;
+    font-weight: 800;
+    font-size: 1.1rem;
+    cursor: pointer;
+    transition: 0.3s cubic-bezier(0.175,0.885,0.32,1.275);
+}
+
+.btn-login:hover {
+    background-color: #f58282;
+    transform: translateY(-3px);
+    box-shadow: 0 10px 20px rgba(248,163,163,0.3);
+}
+
+/* Link Register */
+.login-link {
+    text-align: center;
+    font-size: 0.9rem;
+    margin-top: 25px;
+    color: #777;
+}
+
+.login-link a {
+    color: #4A90A4;
+    font-weight: 700;
+    text-decoration: none;
+}
+
+.login-link a:hover {
+    text-decoration: underline;
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+    .login-container {
+        flex-direction: column;
+        width: 90%;
+        height: auto;
+        margin: 40px 0;
+    }
+    .login-visual {
+        padding: 40px;
+    }
+}
