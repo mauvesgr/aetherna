@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>Article</title>
+
+  <link rel="stylesheet" href="aetherpedia.css">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&family=Borel&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<div class="container">
+
+<!-- SIDEBAR -->
+  <aside class="sidebar">
+    <div class="logo-box">
+      <img src="LOGO.png" alt="logo">
+      <h3>AETHERNA</h3>
+    </div>
+
+    <p class="menu-title">Feature</p>
+<ul class="menu">
+  <li class="menu-item">
+    <span class="icon">🏠</span>
+    <span>dashboard</span>
+  </li>
+
+  <li class="menu-item">
+    <span class="icon">📄</span>
+    <span>aetherlog</span>
+  </li>
+
+  <li class="menu-item active">
+    <span class="icon">📘</span>
+    <span>aetherpedia</span>
+  </li>
+
+  <li class="menu-item">
+    <span class="icon">🏃</span>
+    <span>aetherflow</span>
+  </li>
+
+  <li class="menu-item">
+    <span class="icon">🧠</span>
+    <span>aetherassist</span>
+  </li>
+
+  <li class="menu-item">
+    <span class="icon">🎮</span>
+    <span>aetherplay</span>
+  </li>
+</ul>
+
+    <p class="menu-title">General</p>
+<ul class="menu">
+  <li class="menu-item">
+    <span class="icon">⚙️</span>
+    <span>Settings</span>
+  </li>
+
+  <li class="menu-item">
+    <span class="icon">👤</span>
+    <span>Profile</span>
+  </li>
+</ul>
+  </aside>
+
+  <!-- MAIN -->
+  <main class="main">
+
+    <!-- HEADER -->
+    <div class="header">
+      <h1>AetherPedia</h1>
+
+      <div class="header-right">
+        <input type="text" placeholder="Search">
+        <div class="avatar"></div>
+      </div>
+    </div>
+
+    <!-- CATEGORY BAR -->
+    <div class="category">
+      <span>All</span>
+      <span>Sleep</span>
+      <span class="active">Exercise</span>
+      <span>Nutrition</span>
+      <span>First Aid</span>
+      <span>Wellness</span>
+    </div>
+
+    <!-- ARTICLE CONTENT -->
+    <div class="article-container">
+
+      <!-- IMAGE -->
+      <div class="article-banner"></div>
+
+      <!-- USER -->
+      <div class="article-user">
+        <span>Username</span>
+        <div class="avatar small"></div>
+      </div>
+
+      <!-- TITLE -->
+      <h1 id="title">Article Title</h1>
+      <p class="subtitle" id="subtitle">Article Sub-title</p>
+
+      <!-- CONTENT -->
+      <p id="content">
+        Lorem ipsum...
+      </p>
+
+      <p>
+        Lorem ipsum dolor sit amet, consectetur adipiscing elit...
+      </p>
+
+      <!-- RELATED -->
+      <h3 class="related-title">See More Like This</h3>
+
+      <div class="related">
+        <div class="related-card"></div>
+        <div class="related-text">
+          <h4>Article Title</h4>
+          <p>Short description...</p>
+        </div>
+      </div>
+
+      <div class="related">
+        <div class="related-card"></div>
+        <div class="related-text">
+          <h4>Article Title</h4>
+          <p>Short description...</p>
+        </div>
+      </div>
+
+    </div>
+
+  </main>
+
+</div>
+
+<script src="script_aetherpedia.js"></script>
+</body>
+</html>

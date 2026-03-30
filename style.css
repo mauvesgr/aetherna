@@ -150,7 +150,7 @@ margin-bottom:-10px;
 
 .image-sport-container img{
 width:100%;
-display:block;s
+display:block;
 }
 
 /* ================= */
@@ -389,36 +389,80 @@ scroll-margin-top: -90px;
     padding: 20px;
 }
 
+/* Container kartu */
+.team-wrapper {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    padding: 20px;
+    flex-wrap: wrap; /* Supaya otomatis turun ke bawah jika layar sempit */
+}
+
+/* Kartu Member */
 .team-card {
-    background: rgba(255, 255, 255, 0.9); /* Putih transparan agar warna gradasi sedikit tembus */
-    backdrop-filter: blur(5px); /* Efek kaca kekinian */
-    min-width: 300px;
-    padding: 25px;
-    border-radius: 40px;
+    background: rgba(255, 255, 255, 0.9);
+    backdrop-filter: blur(5px);
+    width: 280px; /* Gunakan width tetap agar konsisten */
+    padding: 20px;
+    border-radius: 35px;
     box-shadow: 0 15px 35px rgba(74, 144, 164, 0.1);
-    border: 2px solid #ffffff; /* Border putih tipis agar terlihat elegan */
+    border: 2px solid #ffffff;
     transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
 }
 
 .team-card:hover {
-    transform: translateY(-20px) scale(1.05);
+    transform: translateY(-15px);
     background: #ffffff;
     box-shadow: 0 25px 50px rgba(74, 144, 164, 0.2);
 }
 
+/* Frame Foto */
 .member-photo {
     width: 100%;
-    height: 320px;
+    height: 250px; /* Tinggi dikurangi agar tidak terlalu jangkung */
     background-color: #f0f0f0;
     border-radius: 25px;
     overflow: hidden;
-    margin-bottom: -50px;
+    margin-bottom: 20px; /* Margin diperbaiki agar teks tidak menumpuk */
+}
+
+/* KUNCI: Mengatur Gambar di dalam Frame */
+.member-photo img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover; /* Gambar akan terpotong rapi tanpa gepeng */
+    display: block;
+}
+
+/* Info Teks */
+.member-info {
+    text-align: center;
 }
 
 .member-info h3 {
     font-weight: 700;
-    font-size: 1.5rem;
+    font-size: 1.3rem;
     color: #2c3e50;
+    margin-bottom: 5px;
+}
+
+.member-info p {
+    color: #4A90A4;
+    font-weight: 500;
+    font-size: 0.95rem;
+}
+
+/* ===== FOOTER ===== */
+.footer {
+  background: var(--clr-dark);
+  color: rgba(0, 0, 0, 0.6);
+  text-align: center;
+  padding: 24px;
+  font-size: 0.98rem;
+  letter-spacing: 0.04em;
 }
 
 /* Responsif untuk layar kecil/HP */

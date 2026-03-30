@@ -1,0 +1,62 @@
+/* ================= AETHERFLOW ================= */
+
+/* CONTAINER */
+.flow-container {
+  padding: 20px 30px;
+}
+
+/* GRID */
+.flow-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+  margin-bottom: 30px;
+}
+
+/* CARD */
+.flow-card {
+  cursor: pointer;
+  transition: transform 0.2s ease;
+}
+
+.flow-card:hover {
+  transform: translateY(-3px);
+}
+
+/* IMAGE */
+.flow-img {
+  width: 100%;
+  height: 120px;
+  background: #d9d9d9;
+  border-radius: 14px;
+  margin-bottom: 8px;
+}
+
+/* TEXT */
+.flow-card p {
+  font-size: 13px;
+  color: #333;
+  line-height: 1.4;
+}
+
+/* SECTION TITLE */
+.section-title {
+  font-size: 18px;
+  font-weight: 600;
+  margin: 15px 0 10px;
+}
+
+/* CATEGORY OVERRIDE (BIAR KHUSUS FLOW) */
+.category {
+  margin-bottom: 10px;
+}
+
+/* ACTIVE TAB (FLOW STYLE) */
+.category span.active {
+  color: #1f5eff;
+}
+
+/* UNDERLINE FLOW */
+.category span.active::after {
+  width: 30px;
+}

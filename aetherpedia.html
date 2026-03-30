@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>AetherPedia</title>
+  <link rel="stylesheet" href="aetherpedia.css">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&family=Pacifico&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Borel&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<div class="container">
+
+  <!-- SIDEBAR -->
+  <aside class="sidebar">
+    <div class="logo-box">
+      <img src="LOGO.png" alt="logo">
+      <h3>AETHERNA</h3>
+    </div>
+
+    <p class="menu-title">Feature</p>
+<ul class="menu">
+  <li class="menu-item">
+    <span class="icon">🏠</span>
+    <span>dashboard</span>
+  </li>
+
+  <li class="menu-item">
+    <span class="icon">📄</span>
+    <span>aetherlog</span>
+  </li>
+
+  <li class="menu-item active">
+    <span class="icon">📘</span>
+    <span>aetherpedia</span>
+  </li>
+
+  <li class="menu-item">
+    <span class="icon">🏃</span>
+    <span>aetherflow</span>
+  </li>
+
+  <li class="menu-item">
+    <span class="icon">🧠</span>
+    <span>aetherassist</span>
+  </li>
+
+  <li class="menu-item">
+    <span class="icon">🎮</span>
+    <span>aetherplay</span>
+  </li>
+</ul>
+
+    <p class="menu-title">General</p>
+<ul class="menu">
+  <li class="menu-item">
+    <span class="icon">⚙️</span>
+    <span>Settings</span>
+  </li>
+
+  <li class="menu-item">
+    <span class="icon">👤</span>
+    <span>Profile</span>
+  </li>
+</ul>
+  </aside>
+
+  <!-- MAIN -->
+  <main class="main">
+
+    <!-- HEADER -->
+    <div class="header">
+      <h1>AetherPedia</h1>
+
+      <div class="header-right">
+        <input type="text" placeholder="Search">
+        <div class="avatar"></div>
+      </div>
+    </div>
+
+    <!-- CATEGORY -->
+    <div class="category">
+      <span class="active">All</span>
+      <span>Sleep</span>
+      <span>Exercise</span>
+      <span>Nutrition</span>
+      <span>First Aid</span>
+      <span>Wellness</span>
+    </div>
+
+    <!-- CONTENT -->
+    <div class="content">
+
+      <!-- LEFT -->
+      <div class="left">
+
+        <h2 class="highlight-title">- Today’s Highlight -</h2>
+
+        <div class="highlight" onclick="openArticle()">
+          <div class="img"></div>
+          <h3>Article Title</h3>
+          <p>Lorem ipsum dolor sit amet consectetur...</p>
+
+          <div class="tag">
+            <span class="blue">Healthy Living</span>
+            <span class="author">Author</span>
+          </div>
+        </div>
+
+        <!-- GRID -->
+        <div class="grid">
+          <div class="card" onclick="openArticle()">
+            <div class="img"></div>
+            <h4>Article Title</h4>
+            <p>Short desc...</p>
+          </div>
+
+          <div class="card" onclick="openArticle()">
+            <div class="img"></div>
+            <h4>Article Title</h4>
+            <p>Short desc...</p>
+          </div>
+
+          <div class="card" onclick="openArticle()">
+            <div class="img"></div>
+            <h4>Article Title</h4>
+            <p>Short desc...</p>
+          </div>
+        </div>
+
+      </div>
+
+<div class="right">
+  <div class="right-header">
+    <h3>Most Popular</h3>
+    <span class="view-all">view all</span>
+  </div>
+
+  <!-- ITEM 1 -->
+  <div class="popular" onclick="openArticle()">
+    <div class="popular-text">
+      <p>Article Title</p>
+
+      <div class="tag">
+        <span class="blue">Healthy Living</span>
+        <span class="author">Author</span>
+      </div>
+    </div>
+
+    <div class="popular-img"></div>
+  </div>
+
+  <!-- ITEM 2 -->
+  <div class="popular" onclick="openArticle()">
+    <div class="popular-text">
+      <p>Article Title</p>
+
+      <div class="tag">
+        <span class="blue">Nutrition</span>
+        <span class="blue">First Aid</span>
+        <span class="author">Author</span>
+      </div>
+    </div>
+
+    <div class="popular-img"></div>
+  </div>
+
+  <!-- ITEM 3 -->
+  <div class="popular" onclick="openArticle()">
+    <div class="popular-text">
+      <p>Article Title</p>
+
+      <div class="tag">
+        <span class="blue">Fitness</span>
+        <span class="author">Author</span>
+      </div>
+    </div>
+
+    <div class="popular-img"></div>
+  </div>
+
+</div>
+
+    </div>
+
+  </main>
+</div>
+
+<script src="script_aetherpedia.js"></script>
+</body>
+</html>
