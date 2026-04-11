@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>AetherLog</title>
+  <link rel="stylesheet" href="aetherlog.css">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<div class="container">
+
+  <!-- SIDEBAR (SAMA STRUKTUR) -->
+  <aside class="sidebar">
+    <div class="logo-box">
+      <img src="LOGO.png" alt="logo">
+      <h3>AETHERNA</h3>
+    </div>
+
+    <p class="menu-title">Feature</p>
+    <ul class="menu">
+      <li class="menu-item">
+        <span class="icon">🏠</span>
+        <span>dashboard</span>
+      </li>
+
+      <li class="menu-item active">
+        <a href="aetherlog.html">
+         <span class="icon">📄</span>
+         <span>aetherlog</span>
+        </a>
+      </li>
+
+      <li class="menu-item">
+        <a href="aetherpedia.html">
+         <span class="icon">📘</span>
+         <span>aetherpedia</span>
+        </a>
+      </li>
+
+      <li class="menu-item">
+      <a href="aetherflow.html">
+        <span class="icon">📘</span>
+        <span>aetherflow</span>
+         </a>
+      </li>
+
+      <li class="menu-item">
+        <span class="icon">🧠</span>
+        <span>aetherassist</span>
+      </li>
+
+      <li class="menu-item">
+        <span class="icon">🎮</span>
+        <span>aetherplay</span>
+      </li>
+    </ul>
+
+    <p class="menu-title">General</p>
+    <ul class="menu">
+      <li class="menu-item">
+        <span class="icon">⚙️</span>
+        <span>Settings</span>
+      </li>
+
+      <li class="menu-item">
+        <span class="icon">👤</span>
+        <span>Profile</span>
+      </li>
+    </ul>
+  </aside>
+
+  <!-- MAIN -->
+  <main class="main">
+
+    <!-- HEADER (SAMA POLA) -->
+    <div class="header">
+      <h1>AetherLog</h1>
+
+      <div class="header-right">
+        <div class="user-box">
+          <p>Username</p>
+          <span>Level 01</span>
+        </div>
+        <div class="avatar"></div>
+      </div>
+    </div>
+
+    <!-- CONTENT -->
+    <div class="content">
+
+      <!-- LOG CARD -->
+      <div class="log-card">
+
+<div class="log-header" id="logDate"></div>
+
+        <div class="log-stats">
+
+          <div class="stat">
+            <p>Sleep</p>
+            <span class="green">7.5 / 8 hour</span>
+          </div>
+
+          <div class="stat">
+            <p>Exercise</p>
+            <span class="green">25 / 30 minute</span>
+          </div>
+
+          <div class="stat">
+            <p>Water</p>
+            <span class="blue">5 / 8 glasses</span>
+          </div>
+
+          <div class="stat">
+            <p>Sedentary</p>
+            <span class="blue">12 / 8 hour</span>
+          </div>
+
+        </div>
+
+        <!-- FOOD -->
+        <div class="food-section">
+          <p>Food</p>
+
+          <div class="food-tags">
+            <span>Dessert / Sweets</span>
+            <span>Fast food</span>
+            <span>Protein</span>
+            <button onclick="addFood()">+</button>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- CHART -->
+      <div class="chart">
+
+        <div class="bar" style="height:120px"></div>
+        <div class="bar" style="height:160px"></div>
+        <div class="bar" style="height:140px"></div>
+        <div class="bar" style="height:170px"></div>
+        <div class="bar" style="height:100px"></div>
+        <div class="bar" style="height:60px"></div>
+        <div class="bar" style="height:150px"></div>
+
+      </div>
+
+    </div>
+
+  </main>
+</div>
+
+<script src="script_aetherlog.js"></script>
+</body>
+</html>
